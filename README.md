@@ -20,7 +20,6 @@ Live IoT feed (second terminal): `python -m tests.iot_simulator`
     outputs/         generated reports (CSV, JSON)
     templates/ static/   dashboard
     tests/           evaluation and IoT simulator
-    docs/            presentation
 
 ## Workflow
 Data -> validation -> SQLite -> LangGraph (Energy -> Maintenance -> Occupancy -> Security -> Supervisor) -> Dashboard, alerts, reports
