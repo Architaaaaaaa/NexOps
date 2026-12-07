@@ -1,0 +1,10 @@
+{
+  "health": 84,
+  "scores": {
+    "Energy": 92,
+    "Maintenance": 78,
+    "Occupancy": 91,
+    "Security": 76
+  },
+  "engine": "LangGraph"
+}

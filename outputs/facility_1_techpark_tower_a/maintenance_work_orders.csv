@@ -1,0 +1,4 @@
+maintenance_id,asset_id,issue_type,maintenance_date,status,priority,asset_name
+2,103,High vibration,2026-12-08,Open,High,Water Pump 1
+3,108,High vibration,2026-12-08,Open,High,Air Handling Unit 2
+1,101,High vibration,2026-12-08,Completed,High,Chiller 1

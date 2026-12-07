@@ -1,0 +1,13 @@
+id,name,type,health,status,risk,days_left,next_service,issue,age,life_used,vibration,temperature
+103,Water Pump 1,Water Pump,0,Critical,100,0.0,2026-12-08,High vibration,5.8,58,5.42,82.39
+108,Air Handling Unit 2,Air Handling Unit,18,Critical,100,0.0,2026-12-08,High vibration,7.9,66,3.27,59.35
+101,Chiller 1,Chiller,40,Critical,72,2.0,2026-12-08,High vibration,9.6,64,3.44,66.78
+111,Diesel Generator 2,Diesel Generator,92,Excellent,0,103.0,2027-03-07,Routine service,11.8,66,2.38,59.84
+104,Elevator 1,Elevator,96,Excellent,0,,2027-03-07,Routine service,11.0,55,2.25,56.27
+105,Diesel Generator 1,Diesel Generator,97,Excellent,0,,2027-03-07,Routine service,2.3,13,2.39,61.67
+106,Cooling Tower 1,Cooling Tower,97,Excellent,0,,2027-03-07,Routine service,9.2,77,2.41,60.23
+110,Elevator 2,Elevator,97,Excellent,0,,2027-03-07,Routine service,16.1,81,2.14,57.11
+102,Air Handling Unit 1,Air Handling Unit,98,Excellent,0,,2027-03-07,Routine service,9.7,81,2.56,58.19
+109,Water Pump 2,Water Pump,99,Excellent,0,,2027-03-07,Routine service,9.2,92,2.43,56.59
+112,Cooling Tower 2,Cooling Tower,99,Excellent,0,,2027-03-07,Routine service,4.4,37,2.06,56.35
+107,Chiller 2,Chiller,100,Excellent,0,,2027-03-07,Routine service,10.1,67,2.49,55.18

@@ -1,0 +1,21 @@
+event_type,severity,timestamp,person,zone,detail
+CCTV: Unattended object,Medium,2026-12-06 08:27:12,Unknown,Server Room,Camera analytics event
+After-hours access,Medium,2026-12-05 03:54:58,EMP-1050,Server Room,Restricted zone entered between 00:00 and 05:00
+CCTV: Loitering,Medium,2026-12-02 09:38:46,Unknown,Server Room,Camera analytics event
+Unescorted visitor,High,2026-12-02 09:28:32,VIS-176,Server Room,Visitor in restricted zone without escort
+Repeated denied access,High,2026-12-01 15:30:18,EMP-1127,Server Room,3 or more refusals within 10 minutes
+CCTV: Forced door,High,2026-11-30 19:06:44,Unknown,Server Room,Camera analytics event
+Clearance violation,High,2026-11-28 15:40:39,EMP-1016,Server Room,Level 1 entered level 3 zone
+Repeated denied access,High,2026-11-27 15:17:16,EMP-1031,Server Room,3 or more refusals within 10 minutes
+After-hours access,Medium,2026-11-25 03:18:03,EMP-1004,Server Room,Restricted zone entered between 00:00 and 05:00
+Repeated denied access,High,2026-11-24 11:30:45,EMP-1144,Server Room,3 or more refusals within 10 minutes
+After-hours access,Medium,2026-11-24 03:32:47,EMP-1103,Server Room,Restricted zone entered between 00:00 and 05:00
+CCTV: Tailgating,Medium,2026-11-23 20:43:11,Unknown,Server Room,Camera analytics event
+Repeated denied access,High,2026-11-22 10:29:56,EMP-1131,Server Room,3 or more refusals within 10 minutes
+CCTV: Tailgating,Medium,2026-11-21 19:25:49,Unknown,Server Room,Camera analytics event
+Unescorted visitor,High,2026-11-21 16:36:41,VIS-125,Server Room,Visitor in restricted zone without escort
+After-hours access,Medium,2026-11-18 02:00:05,EMP-1078,Server Room,Restricted zone entered between 00:00 and 05:00
+Unescorted visitor,High,2026-11-15 14:44:28,VIS-148,Server Room,Visitor in restricted zone without escort
+Clearance violation,High,2026-11-14 11:36:01,EMP-1010,Server Room,Level 1 entered level 3 zone
+Clearance violation,High,2026-11-10 15:16:21,EMP-1025,Server Room,Level 1 entered level 3 zone
+After-hours access,Medium,2026-11-08 02:48:38,EMP-1087,Server Room,Restricted zone entered between 00:00 and 05:00

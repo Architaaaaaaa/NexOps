@@ -1,0 +1,21 @@
+event_type,severity,timestamp,person,zone,detail
+Repeated denied access,High,2026-12-03 15:22:19,EMP-1129,ICU,3 or more refusals within 10 minutes
+Repeated denied access,High,2026-12-03 14:59:45,EMP-1095,Pharmacy,3 or more refusals within 10 minutes
+Clearance violation,High,2026-12-03 10:32:09,EMP-1086,ICU,Level 1 entered level 2 zone
+After-hours access,Medium,2026-12-02 02:43:00,EMP-1005,ICU,Restricted zone entered between 00:00 and 05:00
+CCTV: Loitering,Medium,2026-12-01 18:32:30,Unknown,ICU,Camera analytics event
+Unescorted visitor,High,2026-12-01 13:40:09,VIS-115,ICU,Visitor in restricted zone without escort
+CCTV: Unattended object,Medium,2026-11-29 18:39:16,Unknown,ICU,Camera analytics event
+After-hours access,Medium,2026-11-28 03:27:56,EMP-1043,Pharmacy,Restricted zone entered between 00:00 and 05:00
+After-hours access,Medium,2026-11-28 00:43:51,EMP-1039,ICU,Restricted zone entered between 00:00 and 05:00
+CCTV: Tailgating,Medium,2026-11-27 20:42:27,Unknown,ICU,Camera analytics event
+Repeated denied access,High,2026-11-23 17:12:52,EMP-1064,Pharmacy,3 or more refusals within 10 minutes
+Repeated denied access,High,2026-11-20 11:34:46,EMP-1083,ICU,3 or more refusals within 10 minutes
+CCTV: Tailgating,Medium,2026-11-20 10:39:48,Unknown,Pharmacy,Camera analytics event
+CCTV: Forced door,High,2026-11-14 23:38:46,Unknown,Pharmacy,Camera analytics event
+Clearance violation,High,2026-11-12 15:17:03,EMP-1079,Pharmacy,Level 1 entered level 3 zone
+Unescorted visitor,High,2026-11-12 12:15:27,VIS-130,ICU,Visitor in restricted zone without escort
+After-hours access,Medium,2026-11-12 03:43:51,EMP-1081,Pharmacy,Restricted zone entered between 00:00 and 05:00
+Unescorted visitor,High,2026-11-11 16:44:38,VIS-112,ICU,Visitor in restricted zone without escort
+Clearance violation,High,2026-11-11 09:37:40,EMP-1077,ICU,Level 1 entered level 2 zone
+After-hours access,Medium,2026-11-08 02:33:11,EMP-1023,Pharmacy,Restricted zone entered between 00:00 and 05:00

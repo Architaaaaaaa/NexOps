@@ -1,0 +1,6 @@
+zone,capacity,now,average,peak
+ICU,40,28,71,88
+Outpatient,180,102,73,87
+Parking,150,103,73,88
+Pharmacy,25,18,70,84
+Wards,260,156,72,87

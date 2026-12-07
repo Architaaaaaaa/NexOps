@@ -1,0 +1,11 @@
+agent,priority,action
+Maintenance,High,Water Pump 1: High vibration by 2026-12-08
+Maintenance,High,Air Handling Unit 2: High vibration by 2026-12-08
+Security,High,Investigate Repeated denied access at ICU
+Security,High,Investigate Repeated denied access at Pharmacy
+Security,High,Investigate Clearance violation at ICU
+Energy,Medium,Fix recurring consumption spikes
+Occupancy,Medium,ICU: peak use 88%. Stagger timings or move overflow to under-used areas.
+Occupancy,Medium,Outpatient: peak use 87%. Stagger timings or move overflow to under-used areas.
+Energy,Low,Inspect water lines for leaks
+Energy,Low,Apply occupancy-based lighting schedule

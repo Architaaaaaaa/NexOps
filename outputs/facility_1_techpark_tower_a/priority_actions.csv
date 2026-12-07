@@ -1,0 +1,12 @@
+agent,priority,action
+Maintenance,High,Water Pump 1: High vibration by 2026-12-08
+Maintenance,High,Air Handling Unit 2: High vibration by 2026-12-08
+Maintenance,High,Chiller 1: High vibration by 2026-12-08
+Energy,Medium,Apply occupancy-based lighting schedule
+Energy,Medium,Set back HVAC in unoccupied hours
+Energy,Medium,Fix recurring consumption spikes
+Occupancy,Medium,Cafeteria: average use only 30%. Consolidate or repurpose part of this space.
+Occupancy,Medium,Meeting Rooms: peak use 86%. Stagger timings or move overflow to under-used areas.
+Security,Medium,Investigate CCTV: Unattended object at Server Room
+Security,Medium,Investigate After-hours access at Server Room
+Security,Medium,Investigate CCTV: Loitering at Server Room

@@ -1,0 +1,6 @@
+title,action,kwh,water_l,saving,co2,priority
+Apply occupancy-based lighting schedule,"Dim to the levels in the schedule table; night mode from 00h, 01h, 02h, 03h, 04h, 05h, 06h, 07h, 19h, 20h, 21h, 22h, 23h.",726,0,6534,515,Medium
+Set back HVAC in unoccupied hours,Raise setpoints and run air handlers on occupancy. 1288 unoccupied hours were seen in 90 days.,668,0,6014,474,Medium
+Fix recurring consumption spikes,Investigate the 69 high-usage hours in the alert list.,204,0,1836,145,Low
+Inspect water lines for leaks,"29 hours of abnormal water use. Check valves, tanks and restrooms.",0,18976,1518,0,Low
+Shift flexible loads off peak,Average load peaks at 14:00. Move pumping and charging to night hours.,0,0,0,0,Low

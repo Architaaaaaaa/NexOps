@@ -1,0 +1,6 @@
+zone,capacity,now,average,peak
+Cafeteria,180,34,30,82
+Meeting Rooms,120,66,61,86
+Office Floors,450,295,62,87
+Parking,300,181,61,85
+Server Room,12,8,57,83

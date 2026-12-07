@@ -1,0 +1,5 @@
+title,action,kwh,water_l,saving,co2,priority
+Fix recurring consumption spikes,Investigate the 71 high-usage hours in the alert list.,1418,0,12764,1007,Medium
+Inspect water lines for leaks,"18 hours of abnormal water use. Check valves, tanks and restrooms.",0,12887,1031,0,Low
+Apply occupancy-based lighting schedule,Dim to the levels in the schedule table.,66,0,594,47,Low
+Shift flexible loads off peak,Average load peaks at 14:00. Move pumping and charging to night hours.,0,0,0,0,Low

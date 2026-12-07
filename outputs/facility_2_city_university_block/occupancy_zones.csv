@@ -1,0 +1,6 @@
+zone,capacity,now,average,peak
+Cafeteria,200,37,30,83
+Labs,160,92,61,84
+Lecture Halls,600,324,62,86
+Library,220,154,61,85
+Server Room,10,6,58,80

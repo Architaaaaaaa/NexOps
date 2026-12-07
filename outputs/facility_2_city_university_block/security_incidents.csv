@@ -1,0 +1,21 @@
+event_type,severity,timestamp,person,zone,detail
+Unescorted visitor,High,2026-12-06 16:25:57,VIS-188,Server Room,Visitor in restricted zone without escort
+Repeated denied access,High,2026-12-06 16:25:20,EMP-1105,Server Room,3 or more refusals within 10 minutes
+CCTV: Unattended object,Medium,2026-12-04 08:40:48,Unknown,Server Room,Camera analytics event
+After-hours access,Medium,2026-12-03 03:14:49,EMP-1056,Labs,Restricted zone entered between 00:00 and 05:00
+After-hours access,Medium,2026-12-01 02:04:43,EMP-1085,Server Room,Restricted zone entered between 00:00 and 05:00
+CCTV: Tailgating,Medium,2026-11-30 20:22:26,Unknown,Server Room,Camera analytics event
+CCTV: Forced door,High,2026-11-22 19:35:48,Unknown,Labs,Camera analytics event
+Clearance violation,High,2026-11-22 13:15:01,EMP-1060,Server Room,Level 1 entered level 3 zone
+Clearance violation,High,2026-11-22 11:12:08,EMP-1081,Server Room,Level 1 entered level 3 zone
+Repeated denied access,High,2026-11-21 15:26:36,EMP-1046,Labs,3 or more refusals within 10 minutes
+CCTV: Loitering,Medium,2026-11-20 23:13:56,Unknown,Labs,Camera analytics event
+Repeated denied access,High,2026-11-20 15:44:25,EMP-1121,Server Room,3 or more refusals within 10 minutes
+Repeated denied access,High,2026-11-17 12:16:07,EMP-1103,Server Room,3 or more refusals within 10 minutes
+Unescorted visitor,High,2026-11-13 14:43:02,VIS-155,Labs,Visitor in restricted zone without escort
+After-hours access,Medium,2026-11-12 02:13:23,EMP-1080,Server Room,Restricted zone entered between 00:00 and 05:00
+After-hours access,Medium,2026-11-12 00:36:20,EMP-1056,Labs,Restricted zone entered between 00:00 and 05:00
+CCTV: Tailgating,Medium,2026-11-11 02:27:59,Unknown,Server Room,Camera analytics event
+Unescorted visitor,High,2026-11-09 14:57:21,VIS-128,Labs,Visitor in restricted zone without escort
+Clearance violation,High,2026-11-09 14:01:26,EMP-1108,Labs,Level 1 entered level 2 zone
+After-hours access,Medium,2026-11-08 00:51:28,EMP-1063,Labs,Restricted zone entered between 00:00 and 05:00
